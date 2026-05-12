@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snake and Ladder Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎮 Snake and Ladder Game</h1>
+        
+        <div class="game-info">
+            <div class="player-info">
+                <h2>Player 1 (Red)</h2>
+                <p class="position">Position: <span id="player1-pos">0</span></p>
+                <button id="roll-btn-1" class="roll-btn" onclick="rollDice(1)">Roll Dice</button>
+            </div>
+            
+            <div class="dice-display">
+                <h3>Last Roll: <span id="last-roll">0</span></h3>
+            </div>
+            
+            <div class="player-info">
+                <h2>Player 2 (Blue)</h2>
+                <p class="position">Position: <span id="player2-pos">0</span></p>
+                <button id="roll-btn-2" class="roll-btn" onclick="rollDice(2)">Roll Dice</button>
+            </div>
+        </div>
+
+        <div class="game-board">
+            <div class="board-grid" id="board">
+                <!-- Game tiles will be generated here -->
+            </div>
+        </div>
+
+        <div class="message" id="message">Game Started! Player 1's turn</div>
+        
+        <button class="reset-btn" onclick="resetGame()">Reset Game</button>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
